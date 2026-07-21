@@ -1,0 +1,6 @@
+{
+  "name": "AI Quiz & Interview Prep Platform",
+  "description": "A production-ready platform that dynamically generates custom quizzes, interview prep, and coding challenges on-the-fly using Gemini AI, with comprehensive user statistics, streaks, and gamification.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
