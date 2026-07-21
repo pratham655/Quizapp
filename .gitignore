@@ -1,3 +1,4 @@
+<<<<<<< HEAD
 # Dependencies
 node_modules/
 
@@ -15,3 +16,13 @@ coverage/
 # Environment variables
 .env*
 !.env.example
+=======
+node_modules/
+build/
+dist/
+coverage/
+.DS_Store
+*.log
+.env*
+!.env.example
+>>>>>>> cf21c090ae425fad83d836de3e104a2cd7fb944a
